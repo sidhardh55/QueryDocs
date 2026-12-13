@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Uploaded PDFs & Local Vector Indexes (keep folder structure via .gitkeep)
+data/uploaded_documents/*
+!data/uploaded_documents/.gitkeep
+data/faiss_index/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
