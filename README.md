@@ -4,13 +4,15 @@
 
 QueryDocs is an intelligent AI workspace to upload, explore, understand, and interact with PDF documents using **Retrieval-Augmented Generation (RAG)**, **LangChain**, **HuggingFace Sentence Transformers**, **FAISS**, **Google Gemini API**, and **Streamlit**.
 
+**Live Demo:** https://querydocs-8duffvecjmkyztjbczxvcz.streamlit.app
+
 ## Project Structure
 
 ```text
 Document Rag/
 ├── .streamlit/
 │   └── config.toml               # Dark theme & Streamlit UI configuration
-├── app.py                        # QueryDocs three-section Streamlit workspace
+├── app.py                        # QueryDocs Streamlit workspace
 ├── requirements.txt              # Python dependencies
 ├── .env                          # Local API keys (gitignored)
 ├── .env.example                  # Template for required environment variables
@@ -18,7 +20,7 @@ Document Rag/
 ├── ui/
 │   ├── __init__.py               # Frontend UI package
 │   ├── styles.py                 # Dark-mode SaaS CSS design system & SVG icons
-│   └── components.py             # Sidebar, welcome hero, chat cards & inspector
+│   └── components.py             # Sidebar, welcome hero, and chat cards
 ├── backend/
 │   ├── __init__.py               # Marks backend as a Python package
 │   ├── document_loader.py        # PDF text & metadata extraction
@@ -46,7 +48,7 @@ Document Rag/
    ```env
    GOOGLE_API_KEY=your_actual_api_key
    ```
-4. **Run the app** (once built):
+4. **Run the app**:
    ```powershell
    streamlit run app.py
    ```
